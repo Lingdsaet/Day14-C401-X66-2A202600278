@@ -1,0 +1,218 @@
+*Elementary notions of fairness enshrined in our constitutional jurisprudence dictate that a person receive fair notice not only of the conduct that will subject him to punishment but also of the severity of the penalty that a State may impose.*
+
+**-* *[BMW of North America, Inc. v. Gore](http://scholar.google.com/scholar_case?case=2392505724213128915&q=BMW+v.+Gore&hl=en&as_sdt=2,5)*, cited in Section 1*
+
+*![A row of parked police cars with visible logos on the doors, situated in a parking area during dusk with building lights in the background.](https://biz.libretexts.org/@api/deki/files/8789/7e11ba9b27a8fc4a39d614e92337c85c.jpg?revision=1&size=bestfit&width=802&height=534)*
+
+*Source: Image courtesy of Tara Storm.*
+
+---
+
+##### Learning Objectives
+
+1. Define the burden of proof.
+2. Distinguish between the burden of production and the burden of persuasion.
+3. Compare the civil and criminal burden of proof.
+4. Compare inference and presumption.
+5. Compare circumstantial and direct evidence.
+
+The key to the success of a civil or criminal trial is meeting the **burden of proof**. A *failure* to meet the burden of proof is also a common ground for appeal. In this section, you learn the burden of proof for the plaintiff, prosecution, and defendant. You also are introduced to different classifications of evidence and evidentiary rules that can change the outcome of the trial.
+
+## Definition of the Burden of Proof
+
+The burden of proof is a party’s responsibility to prove a disputed charge, allegation, or defense.Yourdictionary.com, “Definition of Burden of Proof,” accessed September 26, 2010, <http://www.yourdictionary.com/burden-of-proof>. The burden of proof has two components: the **burden of production** and the **burden of persuasion**. The burden of production is the obligation to *present* evidence to the judge or jury. The burden of persuasion is the duty to *convince* the judge or jury to a certain standard, such as **beyond a reasonable doubt**, which is defined shortly. This standard is simply a measuring point and is determined by examining the quantity and quality of the evidence presented. “Meeting the burden of proof” means that a party has introduced enough compelling evidence to reach the standard defined in the burden of persuasion.
+
+The plaintiff or prosecutor generally has the burden of proving the case, including every element of it. The defendant often has the burden of proving any defense. The trier of fact determines whether a party met the burden of proof at trial. The trier of fact would be a judge in a nonjury or **bench trial**. In a *criminal* case, the trier of fact is almost always a jury because of the right to a jury trial in the Sixth Amendment. Jurors are not legal experts, so the judge explains the burden of proof in jury instructions, which are a common source of appeal.
+
+## Burden of Proof in a Civil Case
+
+Burdens of proof vary, depending on the type of case being tried. The plaintiff’s burden of proof in a civil case is called **preponderance of evidence**. Preponderance of evidence requires the plaintiff to introduce slightly more or slightly better evidence than the defense. This can be as low as 51 percent plaintiff to 49 percent defendant. When preponderance of evidence is the burden of proof, the judge or jury must be convinced that it is “more likely than not” that the defendant is liable for the plaintiff’s injuries. Preponderance of evidence is a fairly low standard, but the plaintiff must still produce more and better evidence than the defense. If the plaintiff offers evidence of questionable quality, the judge or jury can find that the burden of proof is not met and the plaintiff loses the case.
+
+The defendant’s burden of proof when proving a defense in a civil case is also preponderance of evidence. For example, in the O. J. Simpson civil case discussed in Chapter 1, O. J. Simpson failed to meet the burden of proving the defense of *alibi*. The defendant does not always have to prove a defense in a civil case. If the plaintiff does not meet the burden of proof, the defendant is victorious without having to present *any evidence at all*.
+
+## Burden of Proof in a Criminal Prosecution
+
+The prosecution’s burden of proof in a criminal case is the most challenging burden of proof in law; it is **beyond a reasonable doubt**. Judges have struggled with a definition for this burden of proof. As Chief Justice Shaw stated nearly a century ago,
+
+[w]hat is reasonable doubt? It is a term often used, probably pretty well understood, but not easily defined. It is not mere possible doubt; because every thing relating to human affairs, and depending on moral evidence, is open to some possible or imaginary doubt. It is that state of the case, which, after the entire comparison and consideration of all the evidence, leaves the minds of jurors in that condition that they cannot say they feel an abiding conviction, to a moral certainty, of the truth of the charge.*Commonwealth v. Webster*, 59 Mass. 295, 320 (1850), accessed September 26, 2010, <http://masscases.com/cases/sjc/59/59mass295.html>.
+
+In general, the prosecution’s evidence must overcome the defendant’s **presumption of innocence**, which the Constitution guarantees as due process of law.*In re Winship*, 397 U.S. 358 (1970), accessed September 26, 2010, <http://www.law.cornell.edu/supct/html/historics/USSC_CR_0397_0358_ZO.html>. This fulfills the policy of criminal prosecutions, which is to punish the guilty, not the innocent. If even a slight chance exists that the defendant is innocent, the case most likely lacks convincing and credible evidence, and the trier of fact should acquit the defendant.
+
+States vary as to their requirements for the defendant’s burden of proof when asserting a defense in a criminal prosecution.Findlaw.com, “The Insanity Defense among the States,” findlaw.com website, accessed October 1, 2010, <http://criminal.findlaw.com/crimes/more-criminal-topics/insanity-defense/the-insanity-defense-among-the-states.html>. Different defenses also have different burdens of proof, as is discussed in detail in Chapter 5 and Chapter 6. Some states require the defendant to meet the burden of production, but require the prosecution to thereafter meet the burden of persuasion, *disproving* the defense to a preponderance of evidence or, in some states, beyond a reasonable doubt. Other states require the defendant to meet the burden of production *and* the burden of persuasion. In these states, the defendant’s standard is typically preponderance of evidence, *not* beyond a reasonable doubt. The defendant does not always have to prove a defense in a criminal prosecution. If the prosecution does not meet the burden of proof, the defendant is acquitted without having to present any evidence at all.
+
+## Example of a Failure to Meet the Burden of Proof
+
+Ann is on trial for first-degree murder. The only key piece of evidence in Ann’s trial is the murder weapon, which was discovered in Ann’s dresser drawer during a law enforcement search. Before Ann’s trial, the defense makes a motion to suppress the murder weapon evidence because the search warrant in Ann’s case was signed by a judge who was inebriated and mentally incompetent. The defense is successful with this motion, and the judge rules that the murder weapon is *inadmissible* at trial. The prosecution decides to proceed anyway. If there is no other convincing and credible evidence of Ann’s guilt, Ann does not need to put on a defense in this case. The prosecution will fail to meet the burden of proof and Ann will be acquitted.
+
+![Flowchart illustrating decision-making process for allocating research funds. Boxes show stages like Proposal Evaluation, Impact, and Funding Prediction, with arrows indicating progress.](https://biz.libretexts.org/@api/deki/files/8688/434a1e5ad595acf7e93a66e36a3b42c0.jpg?revision=1&size=bestfit&width=784&height=852)
+
+
+Figure 2.8 Diagram of the Criminal Burden of Proof
+
+## Inference and Presumption
+
+Parties can use two tools to help meet the burden of proof: **inference** and **presumption**. Jury instructions can include inferences and presumptions and are often instrumental in the successful outcome of a case.
+
+An inference is a conclusion that the judge or jury *may* make under the circumstances. An inference is never mandatory but is a choice. For example, if the prosecution proves that the defendant punched the victim in the face after screaming, “I hate you!” the judge or jury can infer that the punch was thrown intentionally.
+
+A presumption is a conclusion that the judge or jury *must* make under the circumstances. As stated previously, all criminal defendants are presumed innocent. Thus the judge or jury *must* begin any criminal trial concluding that the defendant is not guilty.
+
+Presumptions can be **rebuttable** or **irrebuttable**. A party can disprove a *rebuttable* presumption. The prosecution can rebut the presumption of innocence with evidence proving beyond a reasonable doubt that the defendant is guilty. An irrebuttable presumption is irrefutable and *cannot* be disproved. In some jurisdictions, it is an irrebuttable presumption that children under the age of seven are incapable of forming criminal intent. Thus in these jurisdictions children under the age of seven cannot be criminally prosecuted (although they may be subject to a juvenile adjudication proceeding).
+
+## Circumstantial and Direct Evidence
+
+Two primary classifications are used for evidence: **circumstantial evidence** or **direct evidence**.
+
+Circumstantial evidence indirectly proves a fact. Fingerprint evidence is usually circumstantial. A defendant’s fingerprint at the scene of the crime *directly* proves that the defendant placed a finger at that location. It *indirectly* proves that because the defendant was present at the scene and placed a finger there, the defendant committed the crime. Common examples of circumstantial evidence are fingerprint evidence, DNA evidence, and blood evidence. Criminal cases relying on circumstantial evidence are more difficult for the prosecution because circumstantial evidence leaves room for doubt in a judge’s or juror’s mind. However, circumstantial evidence such as DNA evidence can be very reliable and compelling, so the prosecution can and often does meet the burden of proof using *only* circumstantial evidence.
+
+Direct evidence directly proves a fact. For example, eyewitness testimony is often direct evidence. An eyewitness testifying that he or she saw the defendant commit the crime *directly* proves that the defendant committed the crime. Common examples of direct evidence are eyewitness testimony, a defendant’s confession, or a video or photograph of the defendant committing the crime. Criminal cases relying on direct evidence are easier to prove because there is less potential for reasonable doubt. However, direct evidence can be unreliable and is not necessarily preferable to circumstantial evidence. If an eyewitness is **impeached**, which means he or she loses credibility, the witness’s testimony lacks the evidentiary value of reliable circumstantial evidence such as DNA evidence.
+
+Table 2.2 Comparison of Circumstantial and Direct Evidence in a Burglary Case
+
+| Evidence | Circumstantial | Direct |
+| --- | --- | --- |
+| Fiber from the defendant’s coat found in a residence that has been burglarized | Yes | No—directly proves **presence at the scene**, not that the defendant committed burglary |
+| GPS evidence indicating the defendant drove to the burglarized residence | Yes | No—same explanation as fiber evidence |
+| Testimony from an eyewitness that she saw the defendant go into the backyard of the burglarized residence | Yes | No—could prove trespassing because it directly proves **presence at the scene**, but it does not directly prove burglary |
+| Surveillance camera footage of the defendant purchasing burglar tools | Yes | No—does not directly prove they were used on the residence |
+| Cell phone photograph of the defendant burglarizing the residence | No | Yes—directly proves that the defendant committed the crime |
+| Witness testimony that the defendant confessed to burglarizing the residence | No | Yes—directly proves that the defendant committed the crime |
+| Pawn shop receipt found in the defendant’s pocket for items stolen from the residence | Yes | No—directly proves that the items were pawned, not stolen |
+
+### Casey Anthony Trial Video
+
+Casey Anthony Verdict: Found Not Guilty of Murder
+
+In this video, the jury foreperson in the Casey Anthony trial reads the trial verdict. Casey Anthony was acquitted of murder, manslaughter, and child abuse of her daughter, Caylee Anthony. The evidence in the case was all *circumstantial*, and the coroner did not determine the cause of the victim’s death.David Lohr, “Casey Anthony Verdict: NOT GUILTY of First-Degree Murder,” Huffingtonpost.com website, accessed August 24, 2011, www.huffingtonpost.com/2011/07/05/casey-anthony-trial-verdict\_n\_890173.html#s303265&title=Casey\_Anthony\_Verdict.
+
+---
+
+## Summary
+
+The US Constitution protects criminal defendants from certain statutes and procedures. State constitutions usually mirror the federal and occasionally provide more protection to criminal defendants than the federal Constitution, as long as the state constitutions do not violate federal supremacy. Statutes can be unconstitutional as written or as enforced and must be supported by a sufficient government interest. Statutes that punish without a trial (bills of attainder) or criminal statutes that are applied retroactively (ex post facto) are unconstitutional under Article 1 §§ 9 and 10. Other constitutional protections are in the Bill of Rights, which is the first ten amendments, and the Fourteenth Amendment, which contains the due process clause and the equal protection clause.
+
+The due process clause prohibits the government from taking an individual’s life, liberty, or property arbitrarily, without notice and an opportunity to be heard. Statutes that are vague or criminalize constitutionally protected conduct (overbroad) violate due process. The Fifth Amendment due process clause applies to the federal government, and the Fourteenth Amendment due process clause applies to the states. The Fourteenth Amendment due process clause also selectively incorporates fundamental rights from the Bill of Rights and applies them to the states. Rights incorporated and applied to the states are the right to free speech, the right to privacy, the right to bear arms, the right to be free from cruel and unusual punishment, and the right to a jury trial. The Fourteenth Amendment also contains the equal protection clause, which prevents the government from enacting statutes that discriminate without a sufficient government interest.
+
+The First Amendment protects speech, expression, and expressive conduct from being criminalized without a compelling government interest and a statute that uses the least restrictive means possible. Some exceptions to the First Amendment are precise statutes targeting fighting words, incitement to riot, hate crimes, obscenity, and nude dancing. The First, Third, Fourth, Fifth, Ninth, and Fourteenth Amendments also create a right to privacy that prevents the government from criminalizing the use of birth control, abortion, or consensual sexual relations.
+
+The Second Amendment protects an individual’s right to possess a usable handgun in the home for self-defense. This right is not extended to convicted felons, the mentally ill, commercial sale of firearms, and firearm possession near schools and government buildings. The Eighth Amendment protects criminal defendants from inhumane and excessive punishments. The Sixth Amendment ensures that all facts used to extend a criminal defendant’s sentencing beyond the statutory maximum must be determined by a jury beyond a reasonable doubt.
+
+## YOU BE THE LEGISLATIVE ANALYST
+
+You are an expert on *constitutional law*. Your state’s legislature has hired you to analyze some proposed statutes to ensure that they are constitutional. Read each proposed statute and determine the following: (1) which **part** of the constitution is relevant, (2) whether the statute is **constitutional**, and (3) your **reasoning**. Check your answers using the answer key at the end of the chapter.
+
+1. The proposed statute increases penalties for overdue state income tax **retroactively**. Is the proposed statute constitutional?
+2. The proposed statute makes it a misdemeanor to display **nude art** in a public place. Is the proposed statute constitutional?
+3. The proposed statute enhances the sentence for rape by three years of imprisonment if the defendant is infected with **AIDS**. Is the proposed statute constitutional?
+4. The proposed statute prohibits a defendant with a conviction for any crime involving **alcohol** to possess a handgun in the home. Is the proposed statute constitutional?
+5. The proposed statute mandates fifteen years of **solitary confinement** in prison if the defendant is convicted of forcible rape. Is the proposed statute constitutional?
+
+## Cases of Interest
+
+* *South Dakota v. Asmussen*, 668 N.W.2d 725 (2003), discusses void for vagueness and overbreadth: www.lexisone.com/lx1/caselaw/freecaselaw?action=OCLGetCaseDetail&format= FULL&sourceID=beehfd&searchTerm=ejDa.ecea.aadj.eddQ&searchFlag=y&l1loc=FCLOW.
+* *Christian Legal Society v. Martinez*, 130 S. Ct. 2971 (2010), discusses the First Amendment: [http://scholar.google.com/scholar\_case?case=10772194664096336702&q= Christian+Legal+Society+v.+Martinez&hl=en&as\_sdt=2,5](http://scholar.google.com/scholar_case?case=10772194664096336702&q=Christian+Legal+Society+v.+Martinez&hl=en&as_sdt=2,5).
+* *U.S. v. Alvarez*, 617 F.3d 1198 (2010), discusses freedom of speech: [http://scholar.google.com/scholar\_case?case=3332503989513069132&q= U.S.+v.+Alvarez&hl=en&as\_sdt=2,5&as\_ylo=2010](http://scholar.google.com/scholar_case?case=3332503989513069132&q=U.S.+v.+Alvarez&hl=en&as_sdt=2,5&as_ylo=2010).
+* *Snyder v. Phelps*, No. 09-751 (2011), discusses the First Amendment: <http://www.law.cornell.edu/supct/html/09-751.ZO.html>.
+* *Robinson v. California*, 370 U.S. 660 (1962), discusses cruel and unusual punishment: caselaw.lp.findlaw.com/scripts/getcase.pl?court=us&vol=370&invol=660.
+
+## Articles of Interest
+
+* Selective incorporation: www.law.umkc.edu/faculty/projects/ftrials/conlaw/incorp.htm
+* Violent video games and the First Amendment: <http://www.huffingtonpost.com/2011/06/27/supreme-court-violent-video-games_n_884991.html>
+* Ohio abortion bill: [http://abcnews.go.com/Politics/ohio-heartbeat-bill-abortion-paves-roe-wade -challenge/story?id=12876224](http://abcnews.go.com/Politics/ohio-heartbeat-bill-abortion-paves-roe-wade-challenge/story?id=12876224)
+* Second Amendment and gun control: [http://usgovinfo.about.com/od/guncontrol/Gun\_Control \_and\_the\_Second\_Amendment.htm](http://usgovinfo.about.com/od/guncontrol/Gun_Control_and_the_Second_Amendment.htm)
+* Recent US Supreme Court case on three strikes and its application to juveniles: <http://www.correctionsone.com/juvenile-offenders/articles/2050079-High-Court-Calif-can-apply-3-strikes-law-to-juveniles>
+
+## Websites of Interest
+
+* First Amendment information: www.firstamendmentcenter.org/default.aspx
+* Hate crimes: www.fbi.gov/about-us/investigate/civilrights/hate\_crimes/hate\_crimes
+* Death penalty information: [http://www.deathpenaltyinfo.org](http://www.deathpenaltyinfo.org/)
+
+## Statistics of Interest
+
+* Hate crimes in the United States: www2.fbi.gov/ucr/hc2009/index.html
+* US executions pursuant to the death penalty: [http://www.deathpenaltyinfo.org/number-executions -state-and-region-1976](http://www.deathpenaltyinfo.org/number-executions-state-and-region-1976)
+
+## Answers to You Be the Legislative Analyst
+
+1. (1) The **ex post facto clause** is relevant. (2) The statute is most likely **constitutional**. (3) Even though the statute is retroactive, the statute is not a criminal law, but a tax increase, so there is no violation of the ex post facto clause.
+2. (1) The **First Amendment** and the **due process clause** in the Fourteenth Amendment are relevant. (2) The proposed statute is most likely **unconstitutional**. (3) The statute is probably void for vagueness and overbroad. The word “art” can be interpreted differently by different people, so it leads to uneven application by law enforcement. The statute also fails to give the public notice of what is criminal. In addition, because the statute criminalizes the display of “art,” it is overbroad and includes expressive works that may have artistic value and are protected under the First Amendment pursuant to the *Miller* test of obscenity.
+3. (1) The **equal protection clause** of the Fourteenth Amendment is relevant. (2) The proposed statute is most likely **constitutional**. (3) The statute discriminates against criminal defendants infected with the AIDS virus. However, this classification has a rational basis and is not arbitrary. The state government has an interest in preventing the spread of AIDS, so the statute will probably be upheld under the equal protection clause, even though it is discriminatory.
+4. (1) The **Second Amendment** and the **due process clause** in the Fourteenth Amendment are relevant. (2) The proposed statute is most likely **unconstitutional**. (3) The US Supreme Court has held that the Second Amendment, as applied to the states through the Fourteenth Amendment, protects an individual’s right to possess a usable handgun in the home for self-defense. Although the Court held that an exception could be made for convicted felons, the proposed statute covers *any* crime that involves alcohol, including misdemeanors (such as misdemeanor DUI). Thus it is overbroad and encroaches on the Second Amendment’s guarantee of the right to bear arms.
+5. (1) The **Eighth Amendment** and the **due process clause** in the Fourteenth Amendment are relevant. (2) The proposed statute is most likely **unconstitutional**. (3) The proposed statute appears to be inhumane and excessive for the crime, which makes it cruel and unusual punishment.
+
+---
+
+##### Learning Objectives
+
+1. Compare federal and state courts.
+2. Define jurisdiction.
+3. Compare original and appellate jurisdiction.
+4. Identify the federal courts and determine each court’s jurisdiction.
+5. Identify the state courts and determine each court’s jurisdiction.
+
+Every state has *two* court systems: the *federal* court system, which is the same in all fifty states, and the *state* court system, which varies slightly in each state. Federal courts are fewer in number than state courts. Because of the Tenth Amendment, discussed earlier in Section 2.1.2 "The Scope of State Law", most laws are state laws and therefore most legal disputes go through the state court system.
+
+Federal courts are exclusive; they adjudicate only *federal* matters. This means that a case can go through the federal court system only if it is based on a federal *statute* or the federal *Constitution*. One exception is called **diversity of citizenship**.28 U.S.C. § 1332, accessed August 30, 2010, <http://www.law.cornell.edu/uscode/28/1332.html>. If citizens from different states are involved in a civil lawsuit and the amount in controversy exceeds $75,000, the lawsuit can take place in federal court. All federal *criminal prosecutions* take place in federal courts.
+
+State courts are nonexclusive; they can adjudicate state or federal matters. Thus an individual who wants to sue civilly for a federal matter has the option of proceeding in state or federal court. In addition, someone involved in a lawsuit based on a federal statute or the federal Constitution can remove a lawsuit filed in state court to federal court.28 U.S.C. § 1441 et. seq., accessed August 30, 2010, <http://www.law.cornell.edu/uscode/28/1441.html>. All state *criminal prosecutions* take place in state courts.
+
+## Jurisdiction
+
+Determining which court is appropriate for a particular lawsuit depends on the concept of **jurisdiction**. Jurisdiction has two meanings. A court’s jurisdiction is the power or authority to hear the case in front of it. If a court does not have jurisdiction, it cannot hear the case. Jurisdiction can also be a geographic area over which the court’s authority extends.
+
+There are two prominent types of court jurisdiction. **Original jurisdiction** means that the court has the power to hear a trial. Usually, only *one* opportunity exists for a trial, although some actions result in both a criminal and a civil trial, discussed previously in Chapter 1. During the trial, evidence is presented to a **trier of fact**, which can be either a judge or a jury. The trier of fact determines the facts of a dispute and decides which party prevails at trial by applying the law to those facts. Once the trial has concluded, the next step is an appeal. During an appeal, *no evidence is presented*; the appellate court simply reviews what took place at trial and determines whether or not any major errors occurred.
+
+The power to hear an appeal is called **appellate jurisdiction**. Courts that have appellate jurisdiction review the **trial record** for error. The trial record includes a court reporter’s **transcript**, which is typed notes of the words spoken during the trial and pretrial hearings. In general, with exceptions, appellate courts cannot review a trial record until the trial has ended with a *final judgment*. Once the appellate court has made its review, it has the ability to take three actions. If it finds no compelling or prejudicial errors, it can **affirm** the judgment of the trial court, which means that the judgment remains the same. If it finds a significant error, it can **reverse** the judgment of the trial court, which means that the judgment becomes the opposite (the winner loses, the loser wins). It can also **remand**, which means send the case back to the trial court, with instructions. After remand, the trial court can take action that the appellate court cannot, such as adjust a sentence or order a new trial.
+
+Some courts have only original jurisdiction, but most courts have a little of original and appellate jurisdiction. The US Supreme Court, for example, is primarily an appellate court with appellate jurisdiction. However, it also has original jurisdiction in some cases, as stated in the Constitution, Article III, § 2, clause 2: “In all Cases affecting Ambassadors, other public Ministers and Consuls, and those in which a State shall be Party, the supreme Court shall have original Jurisdiction. In all the other Cases before mentioned, the supreme Court shall have appellate jurisdiction.”
+
+## Example of Original and Appellate Jurisdiction
+
+Paulina is prosecuted for the attempted murder of Ariana. Paulina is represented by public defender Pedro. At Paulina’s trial, in spite of Pedro’s objections, the judge rules that Paulina’s polygraph examination results are admissible, but prohibits the admission of certain witness testimony. Paulina is found guilty and appeals, based on the judge’s evidentiary rulings. While Pedro is writing the appellate brief, he discovers case precedent barring the admission of polygraph examination results. Pedro *can include* the case precedent in his appellate brief but *not the prohibited witness testimony*. The appellate court has the jurisdiction to hold that the objection was improperly overruled by the trial court, but is limited to reviewing the trial record for error. The appellate court *lacks* the jurisdiction to admit new evidence not included in the trial record.
+
+## The Federal Courts
+
+For the purpose of this book, the focus is the federal trial court and the intermediate and highest level appellate courts because these courts are most frequently encountered in a criminal prosecution. Other federal specialty courts do exist but are not discussed, such as bankruptcy court, tax court, and the court of military appeals.
+
+The federal trial court is called the **United States District Court**. Large states like California have more than one district court, while smaller states may have only one. District courts hear all the federal trials, including civil and criminal trials. As stated previously, a dispute that involves only state law, or a state criminal trial, cannot proceed in district court. The exception to this rule is the diversity of citizenship exception for civil lawsuits.
+
+After a trial in district court, the loser gets one **appeal of right**. This means that the intermediate appellate federal court *must* hear an appeal of the district court trial if there are sufficient grounds. The intermediate appellate court in the federal system is the **United States Court of Appeals**. There is less federal law than state law, so only thirteen US Courts of Appeals exist for all fifty states. The US Courts of Appeals are spread out over thirteen judicial circuits and are also referred to as Circuit Courts.
+
+Circuit Courts have appellate jurisdiction and can review the district court criminal and civil trials for error. The Circuit Court reviews only trials that are federal in nature, with the exception of civil lawsuits brought to the district court under diversity of citizenship. As noted in Chapter 1, the federal Constitution governs criminal trials, so *only a guilty defendant* can appeal. In general, with exceptions, appeal of a not-guilty verdict (also called an **acquittal**) violates a defendant’s double jeopardy protection.
+
+After a Circuit Court appeal, the loser has one more opportunity to appeal to the highest-level federal appellate court, which is the **United States Supreme Court**. The US Supreme Court is the highest court in the country and is located in Washington, DC, the nation’s capital. The US Supreme Court has eight associate justices and one chief justice: all serve a lifetime appointment.
+
+The US Supreme Court is a **discretionary court**, meaning it does not have to hear appeals. Unlike the Circuit Courts, the US Supreme Court can pick and choose which appeals it wants to review. The method of applying for review with the US Supreme Court is called filing a petition for a **writ of certiorari**.
+
+Any case from a Circuit Court, or a case *with a federal matter at issue* from a state’s highest-level appellate court, can petition for a writ of certiorari. If the writ is granted, the US Supreme Court reviews the appeal. If the writ is denied, which it is the majority of the time, the ruling of the Circuit Court or state high court is the final ruling. For this reason, the US Supreme Court reverses many cases that are accepted for review. If the US Supreme Court wants to “affirm” the intermediate appellate court ruling, all it has to do is deny the petition and let the lower court ruling stand.
+
+## The State Courts
+
+For the purpose of this book, a representative state court system is reviewed. Slight variations in this system may occur from state to state.
+
+Most states offer their citizens a “people’s court,” typically called small claims court. **Small claims court** is a civil court designed to provide state citizens with a low-cost option to resolve disputes where the amount in controversy is minimal. A traditional small claims court only has the jurisdiction to award money damages. This means that it cannot adjudicate criminal matters or family court matters such as granting a petition for divorce. Small claims courts also limit the amount of money damages available, typically less than $10,000.
+
+Small claims court has special rules that make it amenable to the average individual. Attorneys cannot represent clients in small claims court, although they certainly can represent themselves just like any other individual. Small claims court proceedings are generally informal, and usually no court reporter types what is said. Therefore, no court record exits for appeal. Small claims court *appeals* are the exception to the general rule and are usually new trials where evidence is accepted.
+
+States generally have a **state trial court** that can also be the appellate court for small claims court appeals. This trial court is usually called superior court, circuit court, or county court. State trial courts are generally all-purpose and hear civil litigation matters, state criminal trials, and nonlitigation cases including family law, wills and probate, foreclosures, and juvenile adjudications. States can, however, create “specialty courts” to hear special matters and free up the trial courts for basic criminal prosecutions and civil litigation trials. Some states divide their trial courts into lower and higher levels. The lower-level trial court adjudicates infractions and misdemeanors, along with civil lawsuits with a smaller amount in controversy. The higher-level trial court adjudicates felonies and civil lawsuits with a higher amount in controversy.
+
+The intermediate appellate court for the state court system is usually called the **state court of appeals**, although some smaller or low-population states may have only *one* appellate court called the **state supreme court**. The state courts of appeal provide appeals of right, meaning they *must* hear an appeal coming from the state’s trial court if adequate grounds are present. Appeals can be of any case adjudicated in the state trial court. In state criminal prosecutions, as stated earlier in the discussion of federal appeals, only a guilty defendant can appeal without violating the protection against double jeopardy. At the appellate level, the state court of appeal simply reviews the trial court record for error and does not have the **jurisdiction** to hear new trials or accept evidence.
+
+The highest appellate court for the state court system is usually called the state supreme court. In states that have both intermediate and high-level appellate courts, the state supreme court is a discretionary court that gets to select the appeals it hears, very similar to the US Supreme Court. The state supreme court generally grants a petition for writ of certiorari, or a **petition for review**, if it decides to hear a civil or criminal case coming out of the state court of appeal. If review is denied, the state court of appeal ruling is the final ruling on the case. If review is granted and the state supreme court rules on the case, the loser has one more chance to appeal, *if there is a federal matter*, to the US Supreme Court.
+
+![Flowchart with text boxes: Left, HR Service in red, linked to HR Case Management in green. Right, an arrow pointing right to Knowledge Base and four connected boxes below with additional text.](https://biz.libretexts.org/@api/deki/files/8687/8db5a0e410634d2c11ac0b9dabe48889.jpg?revision=1&size=bestfit&width=949&height=581)
+
+
+Figure 2.7 Diagram of the Court System
+
+---
+
+*A person who unlawfully and by force enters or attempts to enter a person’s dwelling, residence, or occupied vehicle is presumed to be doing so with the intent to commit an unlawful act involving force or violence…*
+
+*- Fla. Stat. Ann. §776.013(4), cited in Section 5.3.3 "Defense of Habitation"*
+
+*![31630461f41c1ebdd9e9631294d00acd.jpg](https://biz.libretexts.org/@api/deki/files/8793/31630461f41c1ebdd9e9631294d00acd.jpg?revision=1)*
+
+*Source: Image courtesy of Tara Storm.*
