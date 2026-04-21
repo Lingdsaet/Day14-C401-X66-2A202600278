@@ -42,12 +42,12 @@ Bài lab dành cho nhóm (4-6 người) được đánh giá trên thang điểm
 
 | Hạng mục | Trạng thái | Bằng chứng (Link/File) | Ghi chú |
 | :--- | :---: | :--- | :--- |
-| **Retrieval Evaluation** | ✅ | [retrieval_eval.py](engine/retrieval_eval.py) | Tính Hit Rate/MRR dựa trên `expected_retrieval_ids`. |
-| **Dataset & SDG** | ✅ | [golden_set.jsonl](data/golden_set.jsonl) | 51 cases, bao gồm cả các case "Adversarial" (Red Teaming). |
-| **Multi-Judge consensus** | ✅ | [llm_judge.py](engine/llm_judge.py) | Sử dụng Dual-Persona (Legal Expert + Helpful Assistant) trên Gemini. |
-| **Regression Testing** | ✅ | [main.py](main.py) | Logic tự động quyết định "RELEASE APPROVED/BLOCKED" dựa trên Delta. |
-| **Performance (Async)** | ✅ | [runner.py](engine/runner.py) | Runner sử dụng Asyncio/Semaphore. Tối ưu hóa song song. |
-| **Failure Analysis** | ✅ | [failure_analysis.md](analysis/failure_analysis.md) | Phân tích "5 Whys" sâu cho lỗi 429 và sụt giảm Hit Rate. |
+| **Retrieval Evaluation** | yes | [retrieval_eval.py](engine/retrieval_eval.py) | Tính Hit Rate/MRR dựa trên `expected_retrieval_ids`. |
+| **Dataset & SDG** | yes | [golden_set.jsonl](data/golden_set.jsonl) | 51 cases, bao gồm cả các case "Adversarial" (Red Teaming). |
+| **Multi-Judge consensus** | yes | [llm_judge.py](engine/llm_judge.py) | Sử dụng Dual-Persona (Legal Expert + Helpful Assistant) trên Gemini. |
+| **Regression Testing** | yes | [main.py](main.py) | Logic tự động quyết định "RELEASE APPROVED/BLOCKED" dựa trên Delta. |
+| **Performance (Async)** | yes | [runner.py](engine/runner.py) | Runner sử dụng Asyncio/Semaphore. Tối ưu hóa song song. |
+| **Failure Analysis** | yes | [failure_analysis.md](analysis/failure_analysis.md) | Phân tích "5 Whys" sâu cho lỗi 429 và sụt giảm Hit Rate. |
 
 ### 👤 2. Điểm Cá nhân (Tự đánh giá: 40/40)
 
